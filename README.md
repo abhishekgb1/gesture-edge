@@ -10,6 +10,8 @@ A lightweight webcam hand gesture demo using OpenCV color thresholding and conto
 
 ## Install
 
+Run these commands from the project folder. If you cloned the repository into the default folder, enter it first with `cd Real-Time-Hand-Gesture-Recognition`.
+
 ### Windows PowerShell
 
 ```powershell
